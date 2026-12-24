@@ -1,42 +1,125 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.3">
-  <style type="text/css">
-    p.p2 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    p.p5 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0000e9; -webkit-text-stroke: #0000e9}
-    li.li3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    li.li4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0000e9; -webkit-text-stroke: #0000e9}
-    span.s1 {font-kerning: none}
-    span.s2 {color: #0000e9; -webkit-text-stroke: 0px #000000}
-    span.s3 {text-decoration: underline ; font-kerning: none; -webkit-text-stroke: 0px #0000e9}
-    span.s4 {-webkit-text-stroke: 0px #000000}
-    span.s5 {text-decoration: underline ; font-kerning: none}
-    span.s6 {font-kerning: none; color: #000000; -webkit-text-stroke: 0px #000000}
-    ul.ul1 {list-style-type: disc}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leo</title>
+
+<!-- Open Graph -->
+<meta property="og:title" content="Leo">
+<meta property="og:description" content="Research &amp; Analysis">
+<meta property="og:image" content="https://edgeofarete.com/hero-dissolution.webp">
+<meta property="og:url" content="https://edgeofarete.com">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leo">
+<meta name="twitter:description" content="Research &amp; Analysis">
+<meta name="twitter:image" content="https://edgeofarete.com/hero-dissolution.webp">
+
+<style>
+@font-face {
+  font-family: 'Computer Modern Serif';
+  src: url('https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/fonts/KaTeX_Main-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --text: #000000;
+  --muted: #666666;
+  --link: #2050df;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  max-width: 728px; /* 680px of text plus 24px each side */
+  margin: 0 auto;
+  padding: 112px 24px 96px;
+  background: #ffffff;
+  color: var(--text);
+  font-family: 'Computer Modern Serif', Georgia, serif;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+h1 {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+footer {
+  margin-top: 96px;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+/* Home */
+.home h1 { margin-bottom: 132px; }
+
+.writing {
+  list-style: none;
+  margin: 64px 0;
+}
+.writing li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 40px;
+}
+.writing li + li { margin-top: 16px; }
+.writing a { flex: 1 1 400px; text-wrap: balance; }
+.writing time { flex: none; color: var(--muted); }
+</style>
 </head>
-<body>
-<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Times; -webkit-text-stroke: #000000"><span class="s1"><b>Edge of Arete</b></span></h1>
-<p class="p2"><span class="s1">I currently work as a researcher at an early-stage investment firm. I previously spent time at an early-stage AI research lab, leading multi-agent research through an economic and philosophical lens. Before that, I spent time at SemiAnalysis and in the US Military. I write science fiction as a hobby and I enjoy sharing my drafts with friends. Feel free to reach out to me if you find anything interesting.</span></p>
-<ul class="ul1">
-  <li class="li3"><span class="s2"><a href="file:///parable"><span class="s3">A Parable</span></a></span><span class="s1"> Jun 8, 2026</span></li>
-  <li class="li4"><span class="s4"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6531081"><span class="s5">The Multi-Agent World Model:</span><span class="s1"><br>
-</span><span class="s5">Coordination in the Agentic Economy</span></a></span><span class="s6"> Apr 6, 2026</span></li>
-  <li class="li4"><span class="s4"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6353398"><span class="s5">When Price Becomes Narrative:</span><span class="s1"><br>
-</span><span class="s5">The Collapse of the Coasean Distinction</span></a></span><span class="s6"> Mar 25, 2026</span></li>
-  <li class="li4"><span class="s4"><a href="file:///dissolution"><span class="s5">Dissolution of the Temporal Structure:</span><span class="s1"><br>
-</span><span class="s5">A Loss of Sovereignty</span></a></span><span class="s6"> Feb 28, 2026</span></li>
-  <li class="li4"><span class="s4"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6223338"><span class="s5">Price as a Construct of Time:</span><span class="s1"><br>
-</span><span class="s5">the Temporal Structure of Contemporary Markets</span></a></span><span class="s6"> Feb 20, 2026</span></li>
-</ul>
-<p class="p5"><span class="s6">X: <a href="https://x.com/EdgeofArete"><span class="s3">EdgeofArete</span></a><br>
-Email: <a href="mailto:leolee@edgeofarete.com"><span class="s3">leolee@edgeofarete.com</span></a></span></p>
-<p class="p3"><span class="s1">© 2026 Leo. All rights reserved.</span></p>
+<body class="home">
+
+<h1>Edge of Arete</h1>
+
+<main>
+  <p>I currently work as a researcher at an early-stage investment firm. I previously spent time at an early-stage AI research lab, leading multi-agent research through an economic and philosophical lens. Before that, I spent time at SemiAnalysis and in the US Military. I write science fiction as a hobby and I enjoy sharing my drafts with friends. Feel free to reach out to me if you find anything interesting.</p>
+
+  <ul class="writing" aria-label="Writing">
+    <li>
+      <a href="/parable">A Parable</a>
+      <time datetime="2026-06-08">Jun 8, 2026</time>
+    </li>
+    <li>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6531081" target="_blank" rel="noopener">The Multi-Agent World Model:<br>Coordination in the Agentic Economy</a>
+      <time datetime="2026-04-06">Apr 6, 2026</time>
+    </li>
+    <li>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6353398" target="_blank" rel="noopener">When Price Becomes Narrative:<br>The Collapse of the Coasean Distinction</a>
+      <time datetime="2026-03-25">Mar 25, 2026</time>
+    </li>
+    <li>
+      <a href="/dissolution">Dissolution of the Temporal Structure:<br>A Loss of Sovereignty</a>
+      <time datetime="2026-02-28">Feb 28, 2026</time>
+    </li>
+    <li>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6223338" target="_blank" rel="noopener">Price as a Construct of Time:<br>the Temporal Structure of Contemporary Markets</a>
+      <time datetime="2026-02-20">Feb 20, 2026</time>
+    </li>
+  </ul>
+
+  <p>X: <a href="https://x.com/EdgeofArete">EdgeofArete</a><br>Email: <a href="mailto:leolee&#64;edgeofarete.com">leolee&#64;edgeofarete.com</a></p>
+</main>
+
+<footer>&copy; 2026 Leo. All rights reserved.</footer>
+
 </body>
 </html>
